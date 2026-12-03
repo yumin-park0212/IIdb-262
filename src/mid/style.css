@@ -85,7 +85,7 @@ h2 {
   background-color: #000;
 }
 
-/* 트랙 목록 : 3열 × 2행 */
+/* 트랙 목록 : 2열 × 3행 */
 .tracklist {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

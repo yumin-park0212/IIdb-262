@@ -4,6 +4,6 @@
 
   border: 1px solid black;
   --wrapper-px: calc(
-    var(--px-mn) + var(--wrapper-px) * (var(--px-mx) - var(--px-mn))
+    var(--px-mn) + var(--vw-progress) * (var(--px-mx) - var(--px-mn))
   );
 }

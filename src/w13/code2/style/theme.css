@@ -45,8 +45,8 @@
 
   color-scheme: light dark;
 
-  --bg: light dark(#fff, #111);
-  --txt: light dark(var(--grey-light-70), var(--grey-dark-70));
+  --bg: light-dark(#fff, #111);
+  --txt: light-dark(var(--grey-light-70), var(--grey-dark-70));
   --primary: light-dark(var(--blue-light-90), var(--blue-dark-90));
 }
 

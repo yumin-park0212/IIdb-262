@@ -1,0 +1,9 @@
+.wrapper {
+  --px-mn: 1.25rem;
+  --px-mx: 10rem;
+
+  border: 1px solid black;
+  --wrapper-px: calc(
+    var(--px-mn) + var(--wrapper-px) * (var(--px-mx) - var(--px-mn))
+  );
+}

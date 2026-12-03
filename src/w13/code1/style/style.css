@@ -21,9 +21,15 @@ h4 {
 }
 
 .wrapper {
+  --wrapper-w-mx: 60rem;
+  --wrapper-px: 5rem;
   > img {
     margin-inline: auto;
   }
+}
+
+.flow {
+  --flow-gy: 2em;
 }
 
 .yt {

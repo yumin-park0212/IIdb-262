@@ -1,0 +1,60 @@
+:root {
+  --blue-light-100: oklch(0.29 0.09 240);
+  --blue-light-95: oklch(0.35 0.1 240);
+  --blue-light-90: oklch(0.4 0.12 240);
+  --blue-light-70: oklch(0.57 0.17 240);
+  --blue-light-50: oklch(0.7 0.19 240);
+  --blue-light-30: oklch(0.83 0.1 240);
+  --blue-light-20: oklch(0.88 0.07 240);
+  --blue-light-15: oklch(0.91 0.05 240);
+  --blue-light-10: oklch(0.93 0.04 240);
+  --blue-light-5: oklch(1 0 240);
+
+  --blue-dark-100: oklch(0.97 0.02 240);
+  --blue-dark-95: oklch(0.94 0.03 240);
+  --blue-dark-90: oklch(0.92 0.05 240);
+  --blue-dark-70: oklch(0.81 0.11 240);
+  --blue-dark-50: oklch(0.7 0.19 240);
+  --blue-dark-30: oklch(0.56 0.17 240);
+  --blue-dark-20: oklch(0.48 0.14 240);
+  --blue-dark-15: oklch(0.44 0.13 240);
+  --blue-dark-10: oklch(0.39 0.11 240);
+  --blue-dark-5: oklch(0.18 0.05 240);
+
+  --grey-light-100: oklch(0.3 0 240);
+  --grey-light-95: oklch(0.36 0 240);
+  --grey-light-90: oklch(0.41 0 240);
+  --grey-light-70: oklch(0.58 0 240);
+  --grey-light-50: oklch(0.71 0 240);
+  --grey-light-30: oklch(0.83 0 240);
+  --grey-light-20: oklch(0.88 0 240);
+  --grey-light-15: oklch(0.91 0 240);
+  --grey-light-10: oklch(0.94 0 240);
+  --grey-light-5: oklch(1 0 240);
+
+  --grey-dark-100: oklch(0.97 0 240);
+  --grey-dark-95: oklch(0.94 0 240);
+  --grey-dark-90: oklch(0.92 0 240);
+  --grey-dark-70: oklch(0.82 0 240);
+  --grey-dark-50: oklch(0.7 0 240);
+  --grey-dark-30: oklch(0.57 0 240);
+  --grey-dark-20: oklch(0.49 0 240);
+  --grey-dark-15: oklch(0.44 0 240);
+  --grey-dark-10: oklch(0.39 0 240);
+  --grey-dark-5: oklch(0.18 0 240);
+
+  color-scheme: light dark;
+
+  --bg: light dark(#fff, #111);
+  --txt: light dark(var(--grey-light-70), var(--grey-dark-70));
+  --primary: light-dark(var(--blue-light-90), var(--blue-dark-90));
+}
+
+body {
+  background: var(--bg);
+  color: var(--txt);
+}
+
+.accent {
+  color: var(--primary);
+}

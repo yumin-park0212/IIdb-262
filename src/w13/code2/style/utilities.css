@@ -1,0 +1,15 @@
+.wrapper {
+  --wrapper-mx: 80rem;
+  --wrapper-px: 2.5rem;
+
+  max-width: var(--wrapper-mx);
+  padding-inline: var(--wrapper-px);
+  margin-inline: auto;
+}
+
+.flow {
+  --flow-gy: 1rem;
+  > *:has(+ *) {
+    margin-block-end: var(--flow-gy);
+  }
+}

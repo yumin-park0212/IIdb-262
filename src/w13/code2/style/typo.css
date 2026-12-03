@@ -1,0 +1,44 @@
+:root {
+  --vw-mn: 30rem;
+  --vw-mx: 90rem;
+
+  --vw-progress: progress(100vw, var(--vw-mn), var(--vw-mx));
+
+  --base-mn: 0.875rem;
+  --base-mx: 1.125rem;
+  --base-real: calc(
+    var(--base-mn) + (var(--base-mx) - var(--base-mn)) * var(--vw-progress)
+  );
+
+  --mult-mn: 1.125;
+  --mult-mx: 1.414;
+  --mult-real: calc(
+    var(--mult-mn) + (var(--mult-mx) - var(--mult-mn)) * var(--vw-progress)
+  );
+
+  --fs-0: calc(var(--base-real) * pow(var(--mult-real), 0));
+  --fs-1: calc(var(--base-real) * pow(var(--mult-real), 1));
+  --fs-2: calc(var(--base-real) * pow(var(--mult-real), 2));
+  --fs-3: calc(var(--base-real) * pow(var(--mult-real), 3));
+  --fs-4: calc(var(--base-real) * pow(var(--mult-real), 4));
+  --fs-5: calc(var(--base-real) * pow(var(--mult-real), 5));
+}
+/* --base-mn: 0.875rem;
+--base-mx: 1.25rem;
+--base-real: calc(
+  var(--base-mn) + (var(--base-mx) - var(--base-mn)) * var(--vw-progress)
+);
+
+--mult-mn: 1.125;
+--mult-mx: 2;
+--mult-real: calc(
+  var(--mult-mn) + (var(--mult-mx) - var(--mult-mn)) * var(--vw-progress)
+); */
+
+.output {
+  opacity: var(--vw-progress);
+  &::after {
+    counter-reset: progress calc(var(—vw-progress) * 100);
+    content: " " counter(progress) "%";
+  }
+}
